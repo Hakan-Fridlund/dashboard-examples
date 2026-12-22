@@ -8,11 +8,12 @@ The purpose is to develop practical skills in data analysis, visualization, dash
 
 ## Planned Tools & Technologies 🔧
 
-- **Tableau Public** – Business intelligence and interactive dashboards.
 - **Power BI Desktop** – Data modeling, analytics and reporting.
-- **Streamlit** – Interactive Python data applications.
 - **Plotly Dash** – Custom interactive dashboards and analytical web applications.
+- **Streamlit + Apache ECharts** (experimental) – Interactive Python data apps with highly customizable charts.
 - **Metabase (Open Source Edition)** – SQL-based business intelligence and dashboards.
+
+*Tableau Public was tried early on but dropped in favor of tools that offer more control over the charts.*
 
 ## Projects
 
