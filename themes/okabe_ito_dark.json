@@ -1,0 +1,110 @@
+﻿
+{
+  "name": "Okabe Ito Dark",
+  "dataColors": [
+    "#56B4E9",
+    "#F0E442",
+    "#CC79A7",
+    "#D55E00",
+    "#0072B2",
+    "#E69F00",
+    "#009E73",
+    "#FFFFFF"
+  ],
+  "background": "#111111",
+  "foreground": "#EAEFF5",
+  "foregroundNeutralSecondary": "#B0BAC5",
+  "foregroundNeutralTertiary": "#8995A2",
+  "backgroundLight": "#252525",
+  "backgroundNeutral": "#3A4652",
+  "tableAccent": "#56B4E9",
+  "good": "#56B4E9",
+  "neutral": "#252525",
+  "bad": "#F06A6A",
+  "minimum": "#F06A6A",
+  "center": "#252525",
+  "maximum": "#56B4E9",
+  "textClasses": {
+    "label": {
+      "fontFace": "Arial",
+      "fontSize": 11,
+      "color": "#EAEFF5"
+    },
+    "title": {
+      "fontFace": "Arial",
+      "fontSize": 12,
+      "color": "#EAEFF5"
+    },
+    "callout": {
+      "fontFace": "Arial",
+      "fontSize": 24,
+      "color": "#EAEFF5"
+    },
+    "header": {
+      "fontFace": "Arial",
+      "fontSize": 11,
+      "color": "#EAEFF5"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontColor": {
+              "solid": {
+                "color": "#EAEFF5"
+              }
+            },
+            "fontFamily": "Arial",
+            "fontSize": 12,
+            "bold": true
+          }
+        ],
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#111111"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "padding": [
+          {
+            "top": 10,
+            "left": 10,
+            "right": 10,
+            "bottom": 10
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#111111"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

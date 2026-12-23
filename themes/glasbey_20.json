@@ -1,0 +1,127 @@
+﻿
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.160.json",
+  "name": "Glasbey 20",
+  "dataColors": [
+    "#CC0036",
+    "#0994D4",
+    "#28540C",
+    "#600C84",
+    "#A20C60",
+    "#6660FC",
+    "#905038",
+    "#049084",
+    "#D86C3C",
+    "#0000EA",
+    "#9678C0",
+    "#593500",
+    "#F6548A",
+    "#08008A",
+    "#978700",
+    "#006A9C",
+    "#843C84",
+    "#D08404",
+    "#781E36",
+    "#0A8640"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#333333",
+  "foregroundNeutralSecondary": "#666666",
+  "foregroundNeutralTertiary": "#999999",
+  "backgroundLight": "#F7F7F7",
+  "backgroundNeutral": "#D9D9D9",
+  "tableAccent": "#009E73",
+  "shapeStroke": "#D9D9D9",
+  "good": "#2166AC",
+  "neutral": "#F7F7F7",
+  "bad": "#B2182B",
+  "minimum": "#B2182B",
+  "center": "#F7F7F7",
+  "maximum": "#2166AC",
+  "textClasses": {
+    "label": {
+      "fontFace": "Arial",
+      "fontSize": 11,
+      "color": "#333333"
+    },
+    "title": {
+      "fontFace": "Arial",
+      "fontSize": 12,
+      "color": "#333333"
+    },
+    "callout": {
+      "fontFace": "Arial",
+      "fontSize": 24,
+      "color": "#333333"
+    },
+    "header": {
+      "fontFace": "Arial",
+      "fontSize": 11,
+      "color": "#333333"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 100
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "padding": [
+          {
+            "top": 10,
+            "left": 10,
+            "right": 10,
+            "bottom": 10
+          }
+        ],
+        "valueAxis": [
+          {
+            "gridlineStyle": "solid",
+            "gridlineColor": {
+              "solid": {
+                "color": "#D9D9D9"
+              }
+            },
+            "labelColor": {
+              "solid": {
+                "color": "#666666"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  },
+  "baseTheme": "Fluent2-CY26SU12"
+}
