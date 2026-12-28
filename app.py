@@ -60,11 +60,13 @@ st.divider()
 if 'counter' not in st.session_state:
     st.session_state.counter = 0
 
-if st.button(f'Push count'):
+if st.button(f'Push count {st.session_state.counter}'):
     st.session_state.counter += 1
+    st.rerun()
 
 if st.button('Reset'):
     st.session_state.counter = 0
+    st.rerun()
 
 st.write(f'Counter value: {st.session_state.counter}')
 
